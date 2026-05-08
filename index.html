@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UUID Generator - Free Online UUID/GUID Generator</title>
+    <meta name="description" content="Free online UUID generator. Generate UUID v4, bulk UUIDs, and GUIDs instantly. Copy with one click.">
+    <meta name="keywords" content="uuid generator, guid generator, uuid v4, random uuid, generate uuid online">
+    <link rel="canonical" href="https://jko-yohan.github.io/uuid-generator/">
+    <meta property="og:title" content="UUID Generator - Free Online UUID/GUID Generator">
+    <meta property="og:description" content="Generate UUID v4 and bulk UUIDs instantly online. Free, no signup required.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jko-yohan.github.io/uuid-generator/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4754582635962628" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1>UUID Generator</h1>
+        <p class="subtitle">Generate random UUIDs (v4) instantly</p>
+    </header>
+    <main>
+        <div class="single-uuid">
+            <div class="uuid-display" id="single-uuid"></div>
+            <div class="btn-row">
+                <button id="btn-generate" class="btn btn-primary">Generate</button>
+                <button id="btn-copy-single" class="btn">Copy</button>
+            </div>
+        </div>
+
+        <div class="bulk-section">
+            <h2>Bulk Generate</h2>
+            <div class="bulk-controls">
+                <div class="control-group">
+                    <label for="bulk-count">Count</label>
+                    <input type="number" id="bulk-count" value="10" min="1" max="1000">
+                </div>
+                <div class="control-group checkbox-group">
+                    <label><input type="checkbox" id="uppercase"> Uppercase</label>
+                </div>
+                <div class="control-group checkbox-group">
+                    <label><input type="checkbox" id="no-hyphens"> No Hyphens</label>
+                </div>
+                <button id="btn-bulk" class="btn btn-primary">Generate Bulk</button>
+                <button id="btn-copy-bulk" class="btn">Copy All</button>
+            </div>
+            <textarea id="bulk-output" readonly spellcheck="false"></textarea>
+        </div>
+
+        <section class="info-section">
+            <h2>What is a UUID?</h2>
+            <p>A UUID (Universally Unique Identifier) is a 128-bit label used for identification in computer systems. UUID v4 uses random numbers to generate unique identifiers. This free UUID generator creates cryptographically strong random UUIDs using your browser's built-in crypto API.</p>
+            <h2>Features</h2>
+            <ul>
+                <li>Generate single or bulk UUIDs (up to 1000)</li>
+                <li>UUID v4 (random) using crypto API</li>
+                <li>Options for uppercase and no-hyphens format</li>
+                <li>Copy to clipboard with one click</li>
+                <li>Works entirely in your browser</li>
+            </ul>
+        </section>
+
+        <div class="ad-placeholder">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-4754582635962628"
+                 data-ad-slot=""
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+    </main>
+    <footer>
+        <p>All processing runs locally in your browser. No data is sent to any server.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
