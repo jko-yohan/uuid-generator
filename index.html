@@ -51,8 +51,20 @@
         </div>
 
         <section class="info-section">
-            <h2>What is a UUID?</h2>
-            <p>A UUID (Universally Unique Identifier) is a 128-bit label used for identification in computer systems. UUID v4 uses random numbers to generate unique identifiers. This free UUID generator creates cryptographically strong random UUIDs using your browser's built-in crypto API.</p>
+            <h2>What is UUID Generator?</h2>
+            <p>UUID Generator is a free online tool that creates Universally Unique Identifiers (UUIDs), also commonly known as GUIDs (Globally Unique Identifiers). A UUID is a 128-bit label standardized by RFC 4122 that is used for identification purposes in computer systems. The format consists of 32 hexadecimal digits displayed in five groups separated by hyphens, following the pattern 8-4-4-4-12 (e.g., 550e8400-e29b-41d4-a716-446655440000).</p>
+            <p>This tool generates UUID version 4 (v4), which uses random or pseudo-random numbers for all significant bits. UUID v4 is the most widely used version because it does not require any central coordination or registration authority. The probability of generating a duplicate UUID v4 is astronomically low - you would need to generate approximately 2.71 quintillion UUIDs to have a 50% chance of a single collision. Our generator uses the Web Crypto API built into modern browsers, which provides cryptographically secure random values for maximum uniqueness and security.</p>
+            <p>UUIDs are essential in distributed systems, databases, APIs, session management, file naming, and anywhere you need unique identifiers without a central authority. They are used extensively in technologies like PostgreSQL, MongoDB, REST APIs, microservices architectures, and cloud computing platforms. This tool lets you generate single UUIDs or bulk-generate up to 1,000 at once, with options for uppercase formatting and hyphen removal.</p>
+
+            <h2>How to Use</h2>
+            <ol>
+                <li><strong>Generate a Single UUID:</strong> Click the "Generate" button to create a new random UUID v4. The generated UUID appears in the display area at the top of the page.</li>
+                <li><strong>Copy to Clipboard:</strong> Click the "Copy" button next to the generated UUID to copy it to your clipboard instantly, ready to paste into your code, database, or configuration file.</li>
+                <li><strong>Bulk Generate:</strong> Enter the number of UUIDs you need (1 to 1,000) in the "Count" field under the "Bulk Generate" section, then click "Generate Bulk" to create multiple UUIDs at once.</li>
+                <li><strong>Customize Format:</strong> Check "Uppercase" to generate UUIDs in uppercase letters (e.g., 550E8400-E29B-...), or check "No Hyphens" to remove the dashes (e.g., 550e8400e29b41d4a716446655440000).</li>
+                <li><strong>Copy All:</strong> Click "Copy All" to copy the entire list of bulk-generated UUIDs to your clipboard, with each UUID on a separate line.</li>
+            </ol>
+
             <h2>Features</h2>
             <ul>
                 <li>Generate single or bulk UUIDs (up to 1000)</li>
@@ -60,18 +72,29 @@
                 <li>Options for uppercase and no-hyphens format</li>
                 <li>Copy to clipboard with one click</li>
                 <li>Works entirely in your browser</li>
+                <li>Cryptographically secure random generation</li>
+                <li>Bulk copy all UUIDs at once</li>
+                <li>No signup, no tracking, completely free</li>
+            </ul>
+
+            <h2>Frequently Asked Questions</h2>
+            <h3>What is the difference between a UUID and a GUID?</h3>
+            <p>UUID (Universally Unique Identifier) and GUID (Globally Unique Identifier) are essentially the same thing. The term UUID is used in most standards and programming languages, while GUID is the term primarily used by Microsoft in the Windows ecosystem and .NET framework. Both refer to the same 128-bit identifier format.</p>
+            <h3>Are UUID v4 values truly unique?</h3>
+            <p>While not mathematically guaranteed to be unique, the probability of generating a duplicate UUID v4 is extraordinarily low. With 122 random bits, there are approximately 5.3 x 10^36 possible UUIDs. In practice, the chance of collision is negligible for any real-world application, even at massive scale.</p>
+            <h3>Can I use these UUIDs as database primary keys?</h3>
+            <p>Yes, UUID v4 values are commonly used as primary keys in databases like PostgreSQL, MySQL, and MongoDB. They are especially useful in distributed systems where multiple nodes need to generate IDs independently without coordination. However, note that random UUIDs can cause index fragmentation in some databases compared to sequential IDs.</p>
+            <h3>Is the generation secure enough for authentication tokens?</h3>
+            <p>This tool uses the Web Crypto API (crypto.getRandomValues), which provides cryptographically secure random numbers. While UUID v4 values generated this way are suitable for many identification purposes, for security-critical tokens like session IDs or API keys, consider using purpose-built token generation libraries that provide additional security features.</p>
+
+            <h2>Tips</h2>
+            <ul>
+                <li><strong>Use lowercase for compatibility:</strong> Most standards and databases expect UUIDs in lowercase. Use the uppercase option only when your specific system requires it.</li>
+                <li><strong>Keep hyphens for readability:</strong> The standard UUID format with hyphens (8-4-4-4-12) is easier to read and widely recognized. Remove hyphens only when your system requires a compact 32-character string.</li>
+                <li><strong>Bulk generate for seeding:</strong> Use the bulk generation feature when you need to seed a test database, create fixture data, or prepare a batch of unique identifiers for import scripts.</li>
+                <li><strong>Verify format in your code:</strong> When accepting UUIDs as input in your applications, validate the format using a regex pattern like <code>/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i</code> to ensure valid UUID v4 values.</li>
             </ul>
         </section>
-
-        <div class="ad-placeholder">
-            <ins class="adsbygoogle"
-                 style="display:block"
-                 data-ad-client="ca-pub-4754582635962628"
-                 data-ad-slot=""
-                 data-ad-format="auto"
-                 data-full-width-responsive="true"></ins>
-            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>
     </main>
     <footer>
         <p>All processing runs locally in your browser. No data is sent to any server.</p>
